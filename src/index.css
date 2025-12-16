@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gym-100: #e0f2fe;
+  --color-gym-500: #0ea5e9;
+  --color-gym-900: #0f172a;
+  --color-gym-accent: #a3e635;
+
+  --font-display: 'Oswald', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+
+  --image-hero-pattern: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1470&auto=format&fit=crop');
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-950 text-white font-sans overflow-x-hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-display uppercase tracking-wider;
+}
+
+.glass-nav {
+  @apply bg-slate-900/80 backdrop-blur-md border-b border-white/10;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-gym-accent to-gym-500;
+}
